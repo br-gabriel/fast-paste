@@ -13,6 +13,12 @@
   <img src="https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black" />
 </p>
 
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/fast-paste-%E2%80%93-snippets-cli/ibbjdbkkblfkaiiplgpggochhogfkklk">
+    <img src="https://img.shields.io/badge/Baixar_na-Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Baixar na Chrome Web Store" />
+  </a>
+</p>
+
 > 🔒 O código-fonte é privado. Este repositório apresenta o projeto: o que ele faz, como foi construído e as decisões técnicas por trás dele.
 
 ---
@@ -20,6 +26,8 @@
 ## 💡 Sobre o projeto
 
 Quem trabalha com atendimento, e-mail ou código repete os mesmos textos dezenas de vezes por dia. O **Fast Paste** guarda esses textos em categorias e os coloca na área de transferência com um clique, ou com um atalho de teclado em qualquer página.
+
+👉 **Disponível gratuitamente na [Chrome Web Store](https://chromewebstore.google.com/detail/fast-paste-%E2%80%93-snippets-cli/ibbjdbkkblfkaiiplgpggochhogfkklk).**
 
 ## ✨ Funcionalidades
 
